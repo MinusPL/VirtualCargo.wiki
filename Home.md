@@ -1,1 +1,9 @@
-Welcome to the VirtualCargo wiki!
+Witamy na wiki poświęconej projektowi VirtualCargo. Czym jest owy program, oraz do czego on służy?
+
+VirtualCargo, jest to w pełni darmowy program stworzony do gry Euro Truck Simulator 2. Na co on pozwala? Dzięki niemu możemy między innymi sprawdzić gdzie znajdują się dane osoby, oraz dowiedzieć się kilku przydatnych informacji o nich, takich jak przewożony ładunek, miejsce docelowe czy też wynagrodzenie. Czym różni się on od innych tego typu programów? Przede wszystkim jest przeznaczony dla zwykłych graczy oraz w przyszłości również dla VSek. Co więcej, do jego posiadania nie są wymagane przymusowe płatności oraz przynależność do VSki. Ponadto, program daje nam możliwość graficznej edycji mapy, a w przyszłości ta funkcja ma zostać jeszcze bardziej rozwinięta.
+
+Program jest ciągle rozwijany, tak więc jeżeli chcesz nam pomóc, masz jakąś propozycję lub po prostu znalazłeś błąd - napisz do nas, a w przypadku błędu, zgłoś go [Tutaj](https://github.com/MinusPL/VirtualCargo/issues).Witamy na wiki poświęconej projektowi VirtualCargo. Czym jest owy program, oraz do czego on służy?
+
+VirtualCargo, jest to w pełni darmowy program stworzony do gry Euro Truck Simulator 2. Na co on pozwala? Dzięki niemu możemy między innymi sprawdzić gdzie znajdują się dane osoby, oraz dowiedzieć się kilku przydatnych informacji o nich, takich jak przewożony ładunek, miejsce docelowe czy też wynagrodzenie. Czym różni się on od innych tego typu programów? Przede wszystkim jest przeznaczony dla zwykłych graczy oraz w przyszłości również dla VSek. Co więcej, do jego posiadania nie są wymagane przymusowe płatności oraz przynależność do VSki. Ponadto, program daje nam możliwość graficznej edycji mapy, a w przyszłości ta funkcja ma zostać jeszcze bardziej rozwinięta.
+
+Program jest ciągle rozwijany, tak więc jeżeli chcesz nam pomóc, masz jakąś propozycję lub po prostu znalazłeś błąd - napisz do nas, a w przypadku błędu, zgłoś go [Tutaj](https://github.com/MinusPL/VirtualCargo/issues).
