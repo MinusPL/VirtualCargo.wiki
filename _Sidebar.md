@@ -3,7 +3,7 @@
 - [Home](https://github.com/MinusPL/VirtualCargo/wiki)
 - Instalacja  
     - Instalacja programu  
-    - Konfiguracja programu  
+    - [Konfiguracja programu](https://github.com/MinusPL/VirtualCargo/wiki/Konfiguracja-programu)  
     - Edycja obrazu mapy  
 - Okno Programu  
     - [Mapa](https://github.com/MinusPL/VirtualCargo/wiki/Mapa)  
