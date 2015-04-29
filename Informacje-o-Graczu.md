@@ -22,7 +22,7 @@ Nazwa ciągnika którym obecnie porusza się gracz.
 
 **4. Przebieg**  
 Jest to aktualny przebieg ciężarówki podany w KM.
-> W przyszłości dodana zostanie możliwośc wyboru między kilkoma jednostkami, np. MPH.
+> W przyszłości dodana zostanie możliwośc wyboru między kilkoma jednostkami, np. Mile.
 
 ***
 
@@ -37,7 +37,7 @@ Miejsce do którego gracz dowozi ładunek. Pierwszą podaną informacją jest mi
 ***
 
 **7. Nazwa ładunku**  
-Jest to nazwa ładunku oraz jego tonaż podany w tonach.
+Jest to nazwa ładunku wraz z jego masą.
 
 ***
 
