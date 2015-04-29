@@ -4,7 +4,7 @@ Na poniższym zdjęciu zostały zaznaczone wszystkie jak dotąd zawarte w progra
 ![VC_player_inf](https://cloud.githubusercontent.com/assets/10326979/7392704/c0c4d140-ee89-11e4-89e7-9d0963790600.png)
 
 **1. Nazwa użytkownika**  
-W tym miejscu wyświetlana jest nazwa użytkownika którą wcześniej zdefiniowaliśmy my lub inny gracz w pliku **config.cfg**.
+W tym miejscu wyświetlana jest nazwa użytkownika którą wcześniej zdefiniowaliśmy my lub inny gracz w pliku [config.cfg](https://github.com/MinusPL/VirtualCargo/wiki/Konfiguracja-programu).
 
 ***
 
