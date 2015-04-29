@@ -2,5 +2,5 @@
 
 - [Home](https://github.com/MinusPL/VirtualCargo/wiki)
 - Okno Programu  
-    - Mapa  
+    - [Mapa](https://github.com/MinusPL/VirtualCargo/wiki/Mapa)  
     - Informacje o Graczu
