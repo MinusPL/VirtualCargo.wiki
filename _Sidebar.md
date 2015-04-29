@@ -1,4 +1,4 @@
-[O Programie](https://github.com/MinusPL/VirtualCargo/wiki)
+[O Programie](https://github.com/MinusPL/VirtualCargo/wiki)   
 Informacje ogólne
 * Okno Programu
 * 1. Mapa
