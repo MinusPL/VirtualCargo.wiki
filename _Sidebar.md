@@ -2,9 +2,6 @@
 
 - [Home](https://github.com/MinusPL/VirtualCargo/wiki)  
 - Changelog  
-
-***
-
 - Instalacja  
     - Instalacja programu  
     - [Konfiguracja programu](https://github.com/MinusPL/VirtualCargo/wiki/Konfiguracja-programu)  
