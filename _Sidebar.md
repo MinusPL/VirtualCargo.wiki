@@ -8,4 +8,6 @@
 - Okno Programu  
     - [Mapa](https://github.com/MinusPL/VirtualCargo/wiki/Mapa)  
     - [Informacje o Graczu](https://github.com/MinusPL/VirtualCargo/wiki/Informacje-o-Graczu)  
-- Changelog  
+- Releases  
+    - Alpha
+        - [0.1.0.4](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.4-Alpha)
