@@ -9,5 +9,11 @@
     - [Mapa](https://github.com/MinusPL/VirtualCargo/wiki/Mapa)  
     - [Informacje o Graczu](https://github.com/MinusPL/VirtualCargo/wiki/Informacje-o-Graczu)  
 - Releases  
-    - Alpha
-        - [0.1.0.4](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.4-Alpha)
+    - Alpha  
+        - [0.1.0.4](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.4-Alpha)  
+- Pre-Releases  
+    - Alpha  
+        - [0.1.0.3](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.3-Alpha)  
+        - [0.1.0.2](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.2-Alpha)
+        - [0.1.0.1](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.1-Alpha)
+        - [0.1.0.0](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.0-Alpha)
