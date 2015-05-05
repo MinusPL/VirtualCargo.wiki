@@ -2,7 +2,7 @@
 
 ***
 
-**2.** Po pobraniu wypakowywujemy folder do dowolnej lokacji.  
+**2.** Po pobraniu, wypakowywujemy folder do dowolnej lokacji.  
 ![wypakuj](https://cloud.githubusercontent.com/assets/10326979/7484533/1894077e-f38a-11e4-8c60-cc98b51b9622.png)  
 
 ***
