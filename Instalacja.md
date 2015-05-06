@@ -21,7 +21,7 @@
 
 ***
 
-**6.** Po skonfigurowaniu programu załaduj grę, by wygenerować plik z danymi. Ważne jest abyś nie tylko załadował profil, ale również samą grę.  
+**6.** Po skonfigurowaniu programu załaduj grę, by wygenerować plik z danymi. Ważne jest abyś nie tylko załadował profil, ale również samą grę (Oznacza to, że plik nie wygeneruje się w menu po załadowaniu profilu, należy nacisnąć przycisk jazdy).  
 
 ***
 
