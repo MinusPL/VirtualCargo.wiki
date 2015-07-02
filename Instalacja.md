@@ -21,10 +21,8 @@
 
 ***
 
-> Ten punkt dotyczy programu w wersji niższej niż 0.1.1.0 A  
-
-**6.** Po skonfigurowaniu programu załaduj grę, by wygenerować plik z danymi. Ważne jest abyś nie tylko załadował profil, ale również samą grę (Oznacza to, że plik nie wygeneruje się w menu po załadowaniu profilu, należy nacisnąć przycisk jazdy).  
+**6.** Jeżeli nie posiadasz jeszcze najnowszej wersji **[Microsoft Visual C++ 2015 Redistributable (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=46881)**, zainstaluj ją.
 
 ***
 
-**7.** Jeżeli wszystko zostało poprawnie wykonane, od teraz po uruchomieniu programu powinieneś zobaczyć swoją pozycję na mapie a po kliknięciu strzałki w dolnym rogu ekranu również dane o ładunku itd.  
+**7.** Jeżeli wszystko zostało poprawnie wykonane, od teraz po uruchomieniu programu powinieneś zobaczyć swoją pozycję na mapie a po kliknięciu strzałki w dolnym rogu ekranu również dane o ładunku itd. (O ile masz włączoną grę)
