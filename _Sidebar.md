@@ -1,6 +1,7 @@
 # **VirtualCargo:**
 
 - [Home](https://github.com/MinusPL/VirtualCargo/wiki)  
+- [Licencja](https://github.com/MinusPL/VirtualCargo/wiki/Licencja)
 - [FAQ](https://github.com/MinusPL/VirtualCargo/wiki/FAQ)
 - Instalacja  
     - [Instalacja programu](https://github.com/MinusPL/VirtualCargo/wiki/Instalacja)  
