@@ -10,11 +10,13 @@ Jest to IP serwera, do którego łączy się program by pozyskać dane o innych 
 
 **2. Port**  
 Port na którym uruchomiony jest serwer.
+> Na chwilę obecną, serwer ma odgórnie ustawiony port 19000
 
 ***
 
 **3. ETS2_PATH**  
 Ścieżka do gry. Ważne jest, aby ścieżka ta prowadziła do **katalogu z grą**.
+> Wartość ta została usunięta w nowych wersjach programu.
 
 ***
 
@@ -24,13 +26,13 @@ Nasza nazwa, która będzie wyświetlana w programie.
 ***
 
 **5. Testing**  
-Posiada wartości `true/false`. Jest ona przeznaczona głównie dla testerów programu. Zmiana wartości na true aktywuje dodatkowe informacje w konsoli.  
-> Na chwilę obecną, zmiana tej wartości nie zmieni NIC, ponieważ jest ona w budowie.   
+Posiada wartości `true/false`.  
+> Wartość ta została usunięta w nowych wersjach, a jej zmiana nie zmieni NIC.
 
 ***
 
 **6. Language**  
 Jest to język w jakim wyświetlane są wszelkie informacje w programie.  
-> Na chwilę obecną, zmiana tej wartości nie zmieni NIC, ponieważ jest ona w budowie. W przyszłości będzie możliwość stworzenia swojego własnego pliku językowego.  
+Instrukcję jak dodać nowy język bądź tłumaczenie znajdziesz [tutaj](https://github.com/MinusPL/VirtualCargo/wiki/W%C5%82asne-t%C5%82umaczenia).  
 
 ***
