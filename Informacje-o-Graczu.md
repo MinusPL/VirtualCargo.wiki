@@ -15,8 +15,7 @@ W tym miejscu wyświetlana jest nazwa użytkownika którą wcześniej zdefiniowa
 ***
 
 **3. Nazwa ciągnika**  
-Nazwa ciągnika którym obecnie porusza się gracz.
-> Na chwilę obecną, nazwy ciągników z modów nie są brane pod uwagę.
+Nazwa ciągnika którym obecnie porusza się gracz.  
 
 ***
 
@@ -27,7 +26,7 @@ Jest to aktualny poziom paliwa danego gracza podany w %.
 
 **5. Przebieg**  
 Jest to aktualny przebieg ciężarówki podany w KM.
-> W przyszłości dodana zostanie możliwośc wyboru między kilkoma jednostkami, np. MPH.
+> W przyszłości dodana zostanie możliwość wyboru między kilkoma jednostkami, np. MPH.
 
 ***
 
@@ -42,8 +41,7 @@ Miejsce do którego gracz dowozi ładunek. Pierwszą podaną informacją jest mi
 ***
 
 **8. Nazwa ładunku**  
-Jest to nazwa ładunku wraz z jego masą.
-> Na chwilę obecną język w jakim zapisana jest nazwa ładunku, zależy od języka gry osoby którą "podglądamy". 
+Jest to nazwa ładunku wraz z jego masą.  
 
 ***
 
