@@ -21,7 +21,7 @@
 
 ***
 
-**6.** Jeżeli nie posiadasz jeszcze najnowszej wersji **[Microsoft Visual C++ 2015 Redistributable (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=46881)**, zainstaluj ją.
+**6.** Jeżeli korzystasz z programu w wersji Alpha 0.1.1 wymagane jest posiadanie **[Microsoft Visual C++ 2015 Redistributable (x86)](https://www.microsoft.com/en-US/download/details.aspx?id=48145)**.
 
 ***
 
