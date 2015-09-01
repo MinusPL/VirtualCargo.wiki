@@ -4,6 +4,7 @@ Mapa jest głównym oknem jakie widzimy w programie. To na niej wyświetlani są
 
 **1. FPS**   
 W tym miejscu wyświetlany jest obecny FPS programu (Klatki na sekundę). W przyszłości planowane jest dodanie większej ilości informacji takich jak np. Informacja o dołączeniu bądź rozłączeniu nowego użytkownika na mapie.
+> W najnowszej wersji programu, ta wartość została wyłączona.
 
 ***
 
