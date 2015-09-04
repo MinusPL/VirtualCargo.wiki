@@ -6,6 +6,8 @@ Na poniższym zdjęciu zostały zaznaczone wszystkie jak dotąd zawarte w progra
 
 **1. Zdjęcie ciągnika**  
 Wyświetlana jest tu ikonka ciągnika, którym obecnie porusza się dany gracz. Pokazuje ona **jedynie** model ciężarówki, nie zamontowane dodatki czy też kolor lakieru.  
+Jeżeli posiadasz niewspierane przez program modyfikacje, istnieje możliwość dodania swojego własnego obrazka.  
+W tym celu odwiedź zakładkę w której wytłumaczone jest [dodawanie nowych ikonek](https://github.com/MinusPL/VirtualCargo/wiki/Ikonki-pojazd%C3%B3w)
 
 ***
 
