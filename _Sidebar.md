@@ -7,7 +7,7 @@
     - [Instalacja programu](https://github.com/MinusPL/VirtualCargo/wiki/Instalacja)  
     - [Konfiguracja programu](https://github.com/MinusPL/VirtualCargo/wiki/Konfiguracja-programu)  
     - [Własne tłumaczenia](https://github.com/MinusPL/VirtualCargo/wiki/W%C5%82asne-t%C5%82umaczenia)  
-    - Własne ikonki pojazdów  
+    - [Własne ikonki pojazdów](https://github.com/MinusPL/VirtualCargo/wiki/Ikonki-pojazd%C3%B3w)  
     - Edycja obrazu mapy  
 - Okno Programu  
     - [Mapa](https://github.com/MinusPL/VirtualCargo/wiki/Mapa)  
