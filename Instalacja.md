@@ -12,7 +12,7 @@
 
 ***
 
-**4.** Uruchom program `Client.exe`. Po przejściu do okienka konsoli powinieneś zauważyć informację o wygenerowaniu pliku konfiguracyjnego. Kliknij dowolny przycisk i zamknij program.
+**4.** Uruchom program `VirtualCargo.exe`. Po przejściu do okienka konsoli powinieneś zauważyć informację o wygenerowaniu pliku konfiguracyjnego. Kliknij dowolny przycisk i zamknij program.
 > Zaleca się zamykanie programu przez okienko z mapą, ponieważ wykonanie tej czynności poprzez konsolę powoduje crasha (nie wpływa on na poprawne działanie programu)  
 
 ***
