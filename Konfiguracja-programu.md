@@ -8,7 +8,7 @@ Jest to IP serwera, do którego łączy się program by pozyskać dane o innych 
 
 ***
 
-**2. Port**  
+**2. PORT**  
 Port na którym uruchomiony jest serwer.
 > Na chwilę obecną, serwer ma odgórnie ustawiony port 19000
 
@@ -20,19 +20,20 @@ Port na którym uruchomiony jest serwer.
 
 ***
 
-**4. Name**  
+**4. NAME**  
 Nasza nazwa, która będzie wyświetlana w programie.
 
 ***
 
-**5. Testing**  
+**5. TESTING**  
 Posiada wartości `true/false`.  
 > Wartość ta została usunięta w nowych wersjach, a jej zmiana nie zmieni NIC.
 
 ***
 
-**6. Language**  
+**6. LANGUAGE**  
 Jest to język w jakim wyświetlane są wszelkie informacje w programie.  
 Instrukcję jak dodać nowy język bądź tłumaczenie znajdziesz [tutaj](https://github.com/MinusPL/VirtualCargo/wiki/W%C5%82asne-t%C5%82umaczenia).  
+> Jeżeli wpisany tam język się nie ładuje, sprawdź czy wartość ta nie jest napisana z małych liter. Jeżeli tak, zmień ją z `Language` na `LANGUAGE`
 
 ***
