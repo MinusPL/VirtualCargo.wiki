@@ -1,6 +1,6 @@
 W VirtualCargo od wersji Alpha 0.1.3 istnieje możliwość dodania swoich własnych tłumaczeń (np. ładunków) lub języka.   
 Należy jednak pamiętać, że będą one działać jedynie osobom które je posiadają.  
-Przed rozpoczęciem prac, dla ułatwienia orientacji w plikach .aff możesz pobrać specjalnie przygotowaną dla tego programu składnię do Notepada++ oraz odwiedzić stronę z kodami języków - [Klik!](virtualcargo.cba.pl/showthread.php?tid=19)
+Przed rozpoczęciem prac, dla ułatwienia orientacji w plikach .aff możesz pobrać specjalnie przygotowaną dla tego rozszerzenia składnię do Notepada++ oraz odwiedzić stronę z kodami języków - [Klik!](virtualcargo.cba.pl/showthread.php?tid=19)
 
 ## Własne tłumaczenia.  
 Aby dodać swoje własne tłumaczenia np. nazwy ładunków z modyfikacji, należy posiadać ich ID.  
@@ -17,10 +17,10 @@ w przypadku ciągników, jest to wartość `accessory_truck_data` w pliku `def/v
 **3.** Tworzymy następującą strukturę:  
 ![localized_strings](https://cloud.githubusercontent.com/assets/10326979/9599063/f3932914-5090-11e5-8d3e-85e0ca6772a7.png)
 * **localized_strings** - definiuje wszystkie wartości podane w klamrach jako tłumaczenia.
-* **nasze_id** - jest to ID naszego ładunku lub ciągnika. W wypadku ładunków, nie posiada ono przedrostka `cargo.`, natomiast w przypadku pojazdów już tak.  
+* **nasze_id** - jest to ID naszego ładunku lub ciągnika. W wypadku ładunków, nie posiada ono przedrostka takiego jak `cargo.`, natomiast w przypadku pojazdów już tak (vehicle.).  
 Wszystko co znajduje za znakiem `=` jest tłumaczeniem.
 
-> Na chwilę obecną w programie ciągle się coś zmienia, więc może się zdarzyć, że wartości po "=" będą w przyszłych wersjach wymagały użycia cudzysłowu (="moje tłumaczenie") lecz nie należy tego robić teraz.  
+> Na chwilę obecną w programie ciągle się coś zmienia, więc może się zdarzyć, że wartości po "=" będą w przyszłych wersjach wymagały użycia cudzysłowów (="moje tłumaczenie") lecz nie należy tego robić teraz.  
 
 ***
 **4.** Po zapisaniu, otwieramy `language.aff` w którym musimy zdefiniować nasz nowy plik.  
