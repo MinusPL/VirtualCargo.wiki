@@ -14,6 +14,7 @@
     - [Informacje o Graczu](https://github.com/MinusPL/VirtualCargo/wiki/Informacje-o-Graczu)  
 - Releases  
     - Alpha  
+        - [0.1.3.0](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.3.0-Alpha)
         - [0.1.2.0](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.2.0-Alpha)
         - [0.1.1.0 R2](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.1.0-Alpha_R2)
         - [~~0.1.1.0~~](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.1.0-Alpha)
