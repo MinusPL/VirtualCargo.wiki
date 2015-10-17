@@ -8,6 +8,8 @@
 6. Wtyczka jest oparta o TelemetrySDK oraz zaprojektowana do pracy z grą Euro Truck Simulator 2.
 7. Żaden z programów nie zawiera wirusów oraz innego rodzaju oprogramowania złośliwego.
 
+_Licencja jest aktualna do odwołania od dnia 24.08.2015_.  
+
 ## EN - VirtualCargo License:
 1. Client, Server and Plugin are **FREE** programs. If you found our programs provided by hostings that require to pay to download file send us message.
 2. Every file in VirtualCargo project belongs to their authors. You cannot use them for your own purpose.
@@ -17,7 +19,5 @@
 6. Plugin has been written using Telemetry SDK and is designed to use with Euro Truck Simulator 2.
 7. Every program is free of malware. If you find any virus or spyware in our program please download newest version from our oficial download.
 
-
-_Licencja jest aktualna do odwołania od dnia 24.08.2015_.  
 _This license is actual from 24.08.2015 until further notice._
 
