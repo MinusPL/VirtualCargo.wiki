@@ -1,27 +1,36 @@
 # **VirtualCargo:**
 
+###POL:###
 - [Home](https://github.com/MinusPL/VirtualCargo/wiki)  
 - [Licencja](https://github.com/MinusPL/VirtualCargo/wiki/Licencja)
 - [FAQ](https://github.com/MinusPL/VirtualCargo/wiki/FAQ)
 - Program
     - [Instalacja programu](https://github.com/MinusPL/VirtualCargo/wiki/Instalacja)  
     - [Konfiguracja programu](https://github.com/MinusPL/VirtualCargo/wiki/Konfiguracja-programu)  
-    - [Własne tłumaczenia](https://github.com/MinusPL/VirtualCargo/wiki/W%C5%82asne-t%C5%82umaczenia)  
-    - [Własne ikonki pojazdów](https://github.com/MinusPL/VirtualCargo/wiki/Ikonki-pojazd%C3%B3w)  
-    - Edycja obrazu mapy  
+    - [Tworzenie własnych tłumaczeń](https://github.com/MinusPL/VirtualCargo/wiki/W%C5%82asne-t%C5%82umaczenia)  
+    - [Tworzenie własnych ikon pojazdów](https://github.com/MinusPL/VirtualCargo/wiki/Ikonki-pojazd%C3%B3w)  
+    - Edycja mapy oraz tła  
 - Okno Programu  
     - [Mapa](https://github.com/MinusPL/VirtualCargo/wiki/Mapa)  
     - [Informacje o Graczu](https://github.com/MinusPL/VirtualCargo/wiki/Informacje-o-Graczu)  
-- Releases  
-    - Alpha  
-        - [0.1.3.0](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.3.0-Alpha)
-        - [0.1.2.0](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.2.0-Alpha)
-        - [0.1.1.0 R2](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.1.0-Alpha_R2)
-        - [~~0.1.1.0~~](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.1.0-Alpha)
-        - [0.1.0.4](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.4-Alpha)  
-- Pre-Releases  
-    - Alpha  
-        - [0.1.0.3](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.3-Alpha)  
-        - [0.1.0.2](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.2-Alpha)
-        - [0.1.0.1](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.1-Alpha)
-        - [0.1.0.0](https://github.com/MinusPL/VirtualCargo/releases/tag/v0.1.0.0-Alpha)
+- Download
+    - [Wszystkie wersje programu](https://github.com/MinusPL/VirtualCargo/wiki/All-versions)  
+    - [Wszystkie łatki](https://github.com/MinusPL/VirtualCargo/wiki/All-patches)
+
+###ENG:###
+
+- [Home](https://github.com/MinusPL/VirtualCargo/wiki)  
+- [License](https://github.com/MinusPL/VirtualCargo/wiki/Licencja#en---virtualcargo-license)
+- [FAQ](https://github.com/MinusPL/VirtualCargo/wiki/FAQ)
+- Program
+    - Program installation  
+    - Program configuration  
+    - Creating your own translations  
+    - Creating your own vehicle icons  
+    - Map and background edit  
+- Program Window  
+    - Map  
+    - Informations about player  
+- Download
+    - [All program versions](https://github.com/MinusPL/VirtualCargo/wiki/All-versions)  
+    - [All patches](https://github.com/MinusPL/VirtualCargo/wiki/All-patches)  
