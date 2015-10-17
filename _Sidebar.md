@@ -33,4 +33,4 @@
     - Informations about player  
 - Download
     - [All program versions](https://github.com/MinusPL/VirtualCargo/wiki/All-versions)  
-    - [All patches](https://github.com/MinusPL/VirtualCargo/wiki/All-patches)  
+    - [All patches](https://github.com/MinusPL/VirtualCargo/wiki/All-patches#all-released-program-patches)  
