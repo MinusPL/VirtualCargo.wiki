@@ -4,7 +4,7 @@
 
 * Łatka ze wszystkich wersji - od **0.1.1.0_R2** do **0.1.2.0**  
 [**VC_patch_0.1.1.0_R2_to_0.1.2.0**](http://www.mediafire.com/download/17bg2ccdnsiqa01/VC_patch_0.1.1.0_R2_to_0.1.2.0.rar)  
-:warning: **Przed tą aktualizacją powinieneś usunąć plik Client.exe**  
+:warning: **Przed tą aktualizacją powinieneś usunąć plik `Client.exe`**  
 <br><br>
 * Łatka ze wszystkich wersji - od **0.1.1.0_R2** do **0.1.3.0**  
 [**VC_patch_0.1.1.0_R2_to_0.1.3.0**](http://www.mediafire.com/download/vd2y32jqnyufjru/VC_patch_0.1.1.0_R2_to_0.1.3.0.rar)  
