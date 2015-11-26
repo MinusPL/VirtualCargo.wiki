@@ -1,7 +1,7 @@
 W VirtualCargo od wersji Alpha 0.1.3 istnieje możliwość dodania swoich własnych ikonek pojazdów z modów.  
 Należy jednak pamiętać, że będą one działać jedynie osobom które je posiadają.  
 Jedynymi potrzebnymi nam programami będzie dowolny edytor tekstu oraz grafiki (np. Notepad, Gimp)  
-Przed rozpoczęciem prac, dla ułatwienia orientacji w plikach .aff możesz pobrać specjalnie przygotowaną dla tego programu składnię do Notepada++ - [Klik!](virtualcargo.cba.pl/showthread.php?tid=19)  
+Przed rozpoczęciem prac, dla ułatwienia orientacji w plikach .aff możesz pobrać specjalnie przygotowaną dla tego programu składnię do Notepada++ - [Klik!](http://virtualcargo.cba.pl/showthread.php?tid=19)  
 
 ## Dodawanie ikonek.  
 Gdy program nie znajdzie odpowiedniego obrazka dla pojazdu z modyfikacji, domyślnie ustawia mu nudnawą, szarą ikonkę. Dzieje się tak, ponieważ jedynymi ikonkami jakie zawiera program, są obrazki podstawowych ciężarówek dostępnych w grze. Można to łatwo zmienić. Aby móc cokolwiek zacząć zrobić, należy posiadać ID pojazdu.  
