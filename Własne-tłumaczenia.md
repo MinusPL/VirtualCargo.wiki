@@ -1,6 +1,6 @@
 W VirtualCargo od wersji Alpha 0.1.3 istnieje możliwość dodania swoich własnych tłumaczeń (np. ładunków) lub języka.   
 Należy jednak pamiętać, że będą one działać jedynie osobom które je posiadają.  
-Przed rozpoczęciem prac, dla ułatwienia orientacji w plikach .aff możesz pobrać specjalnie przygotowaną dla tego rozszerzenia składnię do Notepada++ oraz odwiedzić stronę z kodami języków - [Klik!](https://virtualcargo.cba.pl/showthread.php?tid=19)
+Przed rozpoczęciem prac, dla ułatwienia orientacji w plikach .aff możesz pobrać specjalnie przygotowaną dla tego rozszerzenia składnię do Notepada++ oraz odwiedzić stronę z kodami języków - [Klik!](http://virtualcargo.cba.pl/showthread.php?tid=19)
 
 ## Własne tłumaczenia.  
 Aby dodać swoje własne tłumaczenia np. nazwy ładunków z modyfikacji, należy posiadać ich ID.  
