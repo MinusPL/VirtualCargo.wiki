@@ -1,4 +1,4 @@
-Plikiem w którym możemy edytować ścieżkę do gry, nazwę gracza oraz parę innych rzeczy jest **config.cfg**.  
+Plikiem w którym możemy edytować nazwę gracza, rodzaj gry oraz parę innych rzeczy jest **config.cfg**.  
 Znajdują się tam następujące dane:  
 
 ![config](https://github.com/MinusPL/VirtualCargo/blob/master/Wiki_images/config.png)
