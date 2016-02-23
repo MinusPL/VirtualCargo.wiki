@@ -16,7 +16,7 @@ Jeżeli folder `...\plugins` nie istnieje - stwórz go.
 
 ***
 
-**4.** Uruchom program `VirtualCargo.exe`. Po przejściu do okienka konsoli powinieneś zauważyć informację o wygenerowaniu pliku konfiguracyjnego. Kliknij dowolny przycisk i zamknij program.
+**4.** Uruchom program `VirtualCargo.exe`. Po przejściu do okienka konsoli powinieneś zauważyć informację o wygenerowaniu pliku konfiguracyjnego.
 > Zaleca się zamykanie programu przez okienko z mapą, ponieważ wykonanie tej czynności poprzez konsolę powoduje crasha (nie wpływa on na poprawne działanie programu)  
 
 ***
