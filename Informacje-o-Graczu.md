@@ -27,8 +27,8 @@ Jest to aktualny poziom paliwa danego gracza podany w %.
 ***
 
 **5. Przebieg**  
-Jest to aktualny przebieg ciężarówki podany w KM.
-> W przyszłości dodana zostanie możliwość wyboru między kilkoma jednostkami, np. MPH.
+Jest to aktualny przebieg ciężarówki podany w KM w przypadku ETS2, oraz MI w przypadku ATS.
+> W przyszłości dodana zostanie możliwość wyboru między nimi, np. z MI na KM.
 
 ***
 
@@ -48,7 +48,7 @@ Jest to nazwa ładunku wraz z jego masą.
 ***
 
 **9. Przychód**  
-Wynagrodzenie za dowiezienie danego towaru. Wartość podana jest w EUR.
+Wynagrodzenie za dowiezienie danego towaru. Wartość podana jest w EUR dla ETS2 oraz USD dla ATS.
 > W przyszłości zostanie również wprowadzony przelicznik na inne waluty, zgodnie z kursem podanym w plikach gry.
 
 ***
