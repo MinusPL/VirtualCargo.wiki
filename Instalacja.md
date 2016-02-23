@@ -7,7 +7,11 @@
 
 ***
 
-**3.** Zawartość folderu **Plugin** przenieś do miejsca instalacji gry: `...\Euro Truck Simulator 2\bin\win_x86\plugins\VirtualCargoPlugin.dll`. Jeżeli folder `...\plugins` nie istnieje - stwórz go.  
+**3.** W zależności od stosowanej wersji (32 lub 64 bity), zawartość folderu **Plugin\x86** lub **\x64** przenieś do miejsca instalacji gry:  
+* Dla 32 bit: `...\bin\win_x86\plugins\VirtualCargoPlugin_x86.dll`
+* Dla 64 bit: `...\bin\win_x64\plugins\VirtualCargoPlugin_x64.dll`  
+
+Jeżeli folder `...\plugins` nie istnieje - stwórz go.  
 ![przenies](https://cloud.githubusercontent.com/assets/10326979/7484811/96a16172-f38d-11e4-9df1-553418123adc.png)  
 
 ***
